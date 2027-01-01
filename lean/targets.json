@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "3491a7613e706cad1b84c7864de0a7c2431b3a14379da734636a5eccf7de55c1",
-      "source": {
-        "revision": "fd3f5012566d2a1a100cdef39e597a7de170f07c",
-        "path": "README.md",
-        "sha256": "a5bc8915527e8e1680919d37ce9d43ab1dfb1c0ab477f83e410b1c29b00141a6",
-        "authors": [
-          "George E. Andrews",
-          "Mohamed El Bachraoui"
-        ],
-        "locator": "Section 3, page 9, sentence immediately after equation (3.6), all-positive even-center series.",
-        "prior_credit": "George E. Andrews and Mohamed El Bachraoui define and identify the unsigned counting series in the cited edition."
-      },
       "reading": {
         "en": {
           "statement": "For every natural number $N$, the coefficient of $q^N$ in $E_{1,1,1}(q)$ is the number of even-center tripods of weight $N$. This is $E_{1,1,1}(q)=E(q)$.",
@@ -36,7 +23,44 @@
           "title": "全正号带符号级数给出的偶中心三叉分拆计数",
           "value": "核验偶中心全正号级数的逐次系数与独立定义的偶中心计数相等，并保留两个偶数特征数。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Weight zero has the single empty choice. At weight one, both distinguished entries are zero and the tower is the one-part partition of one.",
+        "correspondence": {
+          "conclusion": "For every natural number $N$, the coefficient of $q^N$ in $E_{1,1,1}(q)$ is the number of even-center tripods of weight $N$. This is $E_{1,1,1}(q)=E(q)$.",
+          "correspondence": "The counter fixes two separately counted even distinguished entries and filters the branch and tower partitions directly. This gives the unsigned enumeration required in the all-positive specialization, beyond a sign assertion.",
+          "definitions": "Use the integer formal power series in equation (3.5). The ordered distinguished entries $(2m,2n)$ are separate from the partitions and both contribute to the weight. The side branches have even parts bounded above by $2m$ and $2n$ respectively, and every tower part is odd and strictly greater than $2m+2n$. The weight also includes all three partition sizes.",
+          "hypotheses": "Every degree is a natural number. Zero sizes and empty partitions are allowed as specified.",
+          "reviewer": "site-review-53-rrbVMsLpE8TsqY1HM9_5K3uRkPqCVL5320SJKdeQ",
+          "scope": "The source equality for the all-positive specialization is interpreted coefficient by coefficient over every natural degree.",
+          "source_statement": "For every natural number $N$, the coefficient of $q^N$ in $E_{1,1,1}(q)$ is the number of even-center tripods of weight $N$. This is $E_{1,1,1}(q)=E(q)$."
+        },
+        "dependencies": "Mathlib supplies integer formal series, inverses with constant coefficient one, and finite enumeration of ordinary integer partitions. The two sides have separate definitions.",
+        "domains": "Natural sizes, finite integer partitions and formal power series with integer coefficients.",
+        "evidence": {
+          "audit_sha256": "8a835c49c0e3a7f00f1777f095f760637e683aca17facffe2d70caf20ab0039e",
+          "owner_pull_request": 1,
+          "proposal_sha256": "663bc674f1eab3360c88747674cb93c7c3370b2b0d3d22cc97f0d5e88291d48c"
+        },
+        "nonvacuity": "In degree zero the empty object contributes one and both sides are defined.",
+        "preparer": "site-publication-fd3f5012566d2a1a100cdef39e597a7de170f07c",
+        "reviewer": "site-review-53-rrbVMsLpE8TsqY1HM9_5K3uRkPqCVL5320SJKdeQ",
+        "source_sha256": "a5bc8915527e8e1680919d37ce9d43ab1dfb1c0ab477f83e410b1c29b00141a6",
+        "target_digest": "3491a7613e706cad1b84c7864de0a7c2431b3a14379da734636a5eccf7de55c1"
+      },
+      "source": {
+        "authors": [
+          "George E. Andrews",
+          "Mohamed El Bachraoui"
+        ],
+        "locator": "Section 3, page 9, sentence immediately after equation (3.6), all-positive even-center series.",
+        "path": "README.md",
+        "prior_credit": "George E. Andrews and Mohamed El Bachraoui define and identify the unsigned counting series in the cited edition.",
+        "revision": "fd3f5012566d2a1a100cdef39e597a7de170f07c",
+        "sha256": "a5bc8915527e8e1680919d37ce9d43ab1dfb1c0ab477f83e410b1c29b00141a6"
+      },
+      "state": "ready",
+      "target_digest": "3491a7613e706cad1b84c7864de0a7c2431b3a14379da734636a5eccf7de55c1"
     }
   }
 }
