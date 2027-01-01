@@ -9,5 +9,34 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20270101-111616-6A13-TripodEvenAllPositive",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "3491a7613e706cad1b84c7864de0a7c2431b3a14379da734636a5eccf7de55c1",
+      "source": {
+        "revision": "fd3f5012566d2a1a100cdef39e597a7de170f07c",
+        "path": "README.md",
+        "sha256": "a5bc8915527e8e1680919d37ce9d43ab1dfb1c0ab477f83e410b1c29b00141a6",
+        "authors": [
+          "George E. Andrews",
+          "Mohamed El Bachraoui"
+        ],
+        "locator": "Section 3, page 9, sentence immediately after equation (3.6), all-positive even-center series.",
+        "prior_credit": "George E. Andrews and Mohamed El Bachraoui define and identify the unsigned counting series in the cited edition."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every natural number $N$, the coefficient of $q^N$ in $E_{1,1,1}(q)$ is the number of even-center tripods of weight $N$. This is $E_{1,1,1}(q)=E(q)$.",
+          "title": "Even-center tripod counts from the signed series with positive signs",
+          "value": "Identify every coefficient with the independently defined even-center count, retaining the two even distinguished entries."
+        },
+        "zh": {
+          "statement": "对每个自然数 $N$，$E_{1,1,1}(q)$ 的 $q^N$ 系数等于重量为 $N$ 的偶中心三叉分拆数，即 $E_{1,1,1}(q)=E(q)$。",
+          "title": "全正号带符号级数给出的偶中心三叉分拆计数",
+          "value": "核验偶中心全正号级数的逐次系数与独立定义的偶中心计数相等，并保留两个偶数特征数。"
+        }
+      }
+    }
+  }
 }
